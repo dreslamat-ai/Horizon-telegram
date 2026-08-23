@@ -10,7 +10,7 @@
  "icon": "small-message",
  "idx": 0,
  "is_hidden": 0,
- "label": "ERPNext Telegram Integration",
+ "label": "Horizon Telegram",
  "links": [
   {
    "hidden": 0,
@@ -84,7 +84,7 @@
  "modified": "2024-05-22 10:15:38.002465",
  "modified_by": "Administrator",
  "module": "Erpnext Telegram Integration",
- "name": "ERPNext Telegram Integration",
+ "name": "Horizon Telegram",
  "number_cards": [],
  "owner": "Administrator",
  "parent_page": "",
@@ -93,5 +93,5 @@
  "roles": [],
  "sequence_id": 41.0,
  "shortcuts": [],
- "title": "ERPNext Telegram Integration"
+ "title": "Horizon Telegram"
 }

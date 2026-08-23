@@ -3,9 +3,9 @@ from __future__ import unicode_literals
 from . import __version__ as app_version
 
 app_name = "erpnext_telegram_integration"
-app_title = "Erpnext Telegram Integration"
-app_publisher = "Youssef Restom"
-app_description = "Telegram Integration For Frappe - Erpnext"
+app_title = "Horizon Telegram"
+app_publisher = "Horizon Premium Services"
+app_description = "إشعارات تليجرام لحركات النظام — تكامل Horizon"
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "youssef@totrox.com"
